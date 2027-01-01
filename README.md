@@ -2,11 +2,13 @@
 Archipelago Manual implementation for [Wings of Vi](https://store.steampowered.com/app/318530/Wings_of_Vi/), a 2D action platformer developed by Grynsoft.
 
 # Manual Rules
-You're expected to play on an endgame savefile where the Purified modifier was picked at the beginning to start with all weapons, and the game was completed with no optional items collected & minimal achievements unlocked (Only the ones for defeating bosses & having all weapons). An Angel mode savefile meeting this criteria is provided in the releases, with more valid saves potentially coming later.
+You're expected to play on an endgame savefile where the Purified modifier was picked at the beginning to start with all weapons, and the game was completed with no optional items collected & minimal achievements unlocked (Only the ones for defeating bosses & having all weapons). An Angel mode and a Mortal mode savefiles meeting this criteria are provided in the releases.
 
 You start in **The Floating Keep - Current time**, with the Darkheim Watch letting you travel to **The Floating Keep - Sleeping memory**. From there, you're only allowed to travel to other areas if you have their respective **Memory Unlock**. Most Memory Unlocks unlock 2 memories - an area and a boss. For example, **Aftermath Part 1** unlocks **Aftermath - Portal memory** and **Aftermath - Myougi memory**. The one exception is **The Acropolis of Anguish** Memory Unlock, which only unlocks one memory - **The Acropolis of Anguish - Gate memory**.
 
 Additionally, while you have access to all 7 weapons from the start, you're only allowed to use weapons you received as items from the multiworld. Some locations may show up in the Manual client as out-of-logic if you do not have certain weapons, but aside from **Angel Bikini Chest** and **Fire Wings Chest** requiring **Weapon of Lust**, as well as the final boss requiring **Weapon of Pride**, these are merely suggestions to prevent unreasonable situations. If you have the Memory Unlock, you are allowed to do the area and boss it unlocks fully!
+
+(Note: locations requiring weapons as a suggestion is currently unimplemented, and is the only major feature that is yet to be implemented)
 
 The goal of the manual is to unlock Heart of the Baneful by collecting enough Demonic Essence, Memory Unlocks and Weapons - the exact amounts are set by the player in options - and then defeat Jeh'Oul and Supreme Jeh'Oul.
 
@@ -58,7 +60,7 @@ The goal of the manual is to unlock Heart of the Baneful by collecting enough De
 
 **Include Achievements** - Adds non-flawless achievements as locations and adds the cosmetics you get for them as filler items. (default: true)
 
-**Include Flawless Achievements** - Adds flawless achievements as locations and adds the cosmetics you get for them as filler items. (default: false)
+**Include Flawless Achievements** - Adds flawless achievements as locations and adds the cosmetics you get for them as filler items. You may check what item you get for beating a boss flawlessly after beating them normally. (default: false)
 
 **Books of Sin** - Replaces the 3 food items with Books of Sin. You will need all 3 books to receive Sin Shrine items. To reduce backtracking, you may still interact with Sin Shrines before having all 3 books. Doing so will grant you their Shrine Gift. Then, once you have all 3 books, you may unlock all your obtained Shrine Gifts all at once. (default: true)
 
@@ -66,6 +68,4 @@ The goal of the manual is to unlock Heart of the Baneful by collecting enough De
 
 **Include Underworld Keys** - Adds locations for the 4 keys found during Portal memory of The Underworld. This aims to address the fact that normally, Portal memory is a pretty challenging section of the game with only one location near its end. (default: true)
 
-**Exclude Underworld Lust Chests** - Ensures that Angel Bikini Chest and Fire Wings Chest locations will not have progression or useful items. These two chests are both near the end of their respective areas and require Weapon of Lust, resulting in very tedious backtracking.
-
-**Prehint Flawless Achievements** - Prehints flawless achievement locations, if they're included. This is a temporary option that will be replaced with the scoutable locations feature once it's supported by the latest stable Manual client.
+**Exclude Underworld Lust Chests** - Ensures that Angel Bikini Chest and Fire Wings Chest locations will not have progression or useful items. These two chests are both near the end of their respective areas and require Weapon of Lust, resulting in very tedious backtracking. (default: true)
