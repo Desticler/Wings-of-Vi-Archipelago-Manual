@@ -291,17 +291,6 @@
             "group": "Item and Location Options"
         },
 		
-		"prehint_flawless_achievements":{
-			"display_name": "Prehint Flawless Achievements",
-            "description": [
-                "Prehints flawless achievement locations, if they're included.",
-				"This is a temporary option that will be replaced with the scoutable locations feature once it's supported by the latest stable Manual client."
-            ],
-            "type": "Toggle",
-            "default": false,
-            "group": "Temporary Options"
-        },
-		
 		"random_starting_weapon":{
 			"display_name": "Random Starting Weapon",
             "description": [
