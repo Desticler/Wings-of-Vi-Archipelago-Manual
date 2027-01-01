@@ -42,20 +42,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
-    if (is_option_enabled(multiworld, player, "prehint_flawless_achievements") and is_option_enabled(multiworld, player, "include_flawless_achievements")):
-        world.options.start_location_hints.value.add("First Encounter - Flawless!")
-        world.options.start_location_hints.value.add("First Blood - Flawless!")
-        world.options.start_location_hints.value.add("Shocking - Flawless!")
-        world.options.start_location_hints.value.add("Bejeweled - Flawless!")
-        world.options.start_location_hints.value.add("404 - Flawless!")
-        world.options.start_location_hints.value.add("Kick Grass - Flawless!")
-        world.options.start_location_hints.value.add("Grave Danger - Flawless!")
-        world.options.start_location_hints.value.add("Stone Cold Killer - Flawless!")
-        world.options.start_location_hints.value.add("Deja Vu - Flawless!")
-        world.options.start_location_hints.value.add("Double Trouble - Flawless!")
-        world.options.start_location_hints.value.add("Long Live The Queen - Flawless!")
-        world.options.start_location_hints.value.add("Demon Lord Vanquisher - Flawless!")
-        world.options.start_location_hints.value.add("Savior - Flawless!")
+    pass
         
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
@@ -122,6 +109,10 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
     return item_config
+    
+# The item pool before place_item(_category) are processed, in case you want to see the raw item pool at that stage
+def before_create_items_place_items(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
+    return item_pool
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
