@@ -209,7 +209,8 @@
 		"include_flawless_achievements":{
 			"display_name": "Include Flawless Achievements",
             "description": [
-                "Adds flawless achievements as locations and adds the cosmetics you get for them as filler items."
+                "Adds flawless achievements as locations and adds the cosmetics you get for them as filler items.",
+				"You may check what item you get for beating a boss flawlessly after beating them normally."
             ],
             "type": "Toggle",
             "default": false,
