@@ -224,7 +224,8 @@
         "Aftermath - Myougi memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Wings of Myougi Chest",
@@ -271,7 +272,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Gift of Lust",
       "region": "Aftermath Part 2",
       "category": [
@@ -304,7 +305,8 @@
         "Aftermath - Pr'gora memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Ponytail Chest",
@@ -351,7 +353,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Gift of Greed",
       "region": "Terrestrial Vale Part 1",
       "category": [
@@ -384,7 +386,8 @@
         "Terrestrial Vale - Electram memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Fairy Wings Chest",
@@ -447,7 +450,8 @@
         "Terrestrial Vale - Amethyst memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Mushroom",
@@ -467,7 +471,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Gift of Wrath",
       "region": "Sinister Grotto Part 1",
       "category": [
@@ -545,7 +549,8 @@
         "Sinister Grotto - Dark Annihilator memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Gotta Go Fast!",
@@ -617,7 +622,8 @@
         "Sinister Grotto - Terravine memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Darkheim Robes from Villager",
@@ -646,7 +652,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Gift of Gluttony",
       "region": "The Underworld Part 1",
       "category": [
@@ -706,9 +712,10 @@
         "The Underworld - Kratarac memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
-	{
+    {
       "name": "Top Path Underworld Key",
       "region": "The Underworld Part 2",
       "category": [
@@ -717,7 +724,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Right Path Underworld Key",
       "region": "The Underworld Part 2",
       "category": [
@@ -726,7 +733,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Bottom Path Underworld Key",
       "region": "The Underworld Part 2",
       "category": [
@@ -744,7 +751,7 @@
       ],
       "requires": "|Weapon of Lust|"
     },
-	{
+    {
       "name": "Final Underworld Key",
       "region": "The Underworld Part 2",
       "category": [
@@ -787,7 +794,8 @@
         "The Underworld - Ancient Constructs memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Angel Knight Helmet Chest",
@@ -807,7 +815,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Gift of Envy",
       "region": "The Acropolis of Anguish",
       "category": [
@@ -858,7 +866,8 @@
         "The Acropolis of Anguish - Myougi memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Blob Companion Chest",
@@ -912,7 +921,8 @@
         "The Acropolis of Anguish - Twin Orcs memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Angel Knight Sword Chest",
@@ -941,7 +951,7 @@
       ],
       "requires": ""
     },
-	{
+    {
       "name": "Gift of Sloth",
       "region": "Path of Decay",
       "category": [
@@ -983,7 +993,8 @@
         "Path of Decay - Azurel memory",
         "Flawless Achievements"
       ],
-      "requires": ""
+      "requires": "",
+	  "scoutable": true
     },
     {
       "name": "Defeat Jeh'Oul",
@@ -993,11 +1004,11 @@
         "Bosses"
       ],
       "requires": "",
-	  "dont_place_item_category": [
+      "dont_place_item_category": [
         "Memory Unlocks",
         "Weapons",
         "Essence",
-		"Books of Sin"
+        "Books of Sin"
       ]
     },
     {
@@ -1008,11 +1019,11 @@
         "Achievements"
       ],
       "requires": "",
-	  "dont_place_item_category": [
+      "dont_place_item_category": [
         "Memory Unlocks",
         "Weapons",
         "Essence",
-		"Books of Sin"
+        "Books of Sin"
       ]
     },
     {
@@ -1023,11 +1034,12 @@
         "Flawless Achievements"
       ],
       "requires": "",
-	  "dont_place_item_category": [
+	  "scoutable": true,
+      "dont_place_item_category": [
         "Memory Unlocks",
         "Weapons",
         "Essence",
-		"Books of Sin"
+        "Books of Sin"
       ]
     },
     {
@@ -1038,11 +1050,11 @@
         "Heart of the Baneful - Jeh'Oul Final Form memory"
       ],
       "requires": "|Weapon of Pride|",
-	  "dont_place_item_category": [
+      "dont_place_item_category": [
         "Memory Unlocks",
         "Weapons",
         "Essence",
-		"Books of Sin"
+        "Books of Sin"
       ]
     },
     {
@@ -1053,11 +1065,11 @@
         "Achievements"
       ],
       "requires": "|Weapon of Pride|",
-	  "dont_place_item_category": [
+      "dont_place_item_category": [
         "Memory Unlocks",
         "Weapons",
         "Essence",
-		"Books of Sin"
+        "Books of Sin"
       ]
     },
     {
@@ -1068,11 +1080,12 @@
         "Flawless Achievements"
       ],
       "requires": "|Weapon of Pride|",
-	  "dont_place_item_category": [
+	  "scoutable": true,
+      "dont_place_item_category": [
         "Memory Unlocks",
         "Weapons",
         "Essence",
-		"Books of Sin"
+        "Books of Sin"
       ]
     }
   ]
